@@ -10,7 +10,7 @@ import SubmitIssueWorkflow from "./workflows/submit_issue.ts";
 export default Manifest({
   name: "deno-issue-submission",
   description: "A basic sample that demonstrates issue submission to channel",
-  icon: "assets/default_new_app_icon.png",
+  icon: "assets/icon.png",
   workflows: [SubmitIssueWorkflow],
   functions: [PostIssueMessage],
   outgoingDomains: [],
